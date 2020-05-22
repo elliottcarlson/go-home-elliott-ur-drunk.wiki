@@ -1,5 +1,9 @@
 # Official BACTrack Android SDK API Reference
 
+SDK Download: https://developer.bactrack.com/downloads
+
+API Reference (this page): https://developer.bactrack.com/documentation#android-bactrack-api
+
 ## Constructor
 
 ```public BACtrackAPI(Context context, final BACtrackAPICallbacks bacTrackAPICallbacks, String apiKey)```
